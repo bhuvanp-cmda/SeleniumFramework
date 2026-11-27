@@ -1,0 +1,2 @@
+This is a sample file for Selenium automation testing.
+File upload functionality is being tested.
